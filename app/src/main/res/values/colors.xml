@@ -2,4 +2,30 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary (blue) variations -->
+    <color name="primary_blue">#FF202AFF</color>
+    <color name="primary_blue_light">#FF738BFF</color>
+    <color name="primary_blue_dark">#FF0017CC</color>
+
+    <!-- Secondary (red) variations -->
+    <color name="secondary_red">#FFEE3038</color>
+    <color name="secondary_red_light">#FFFF5A60</color>
+    <color name="secondary_red_dark">#FFBB2028</color>
+
+    <!-- Accent colors for highlights -->
+    <color name="accent_teal">#FF03DAC5</color>
+    <color name="accent_yellow">#FFFFEB3B</color>
+
+    <!-- Neutrals -->
+    <color name="background_gray">#C3C3C3</color>
+    <color name="surface_white">#FFFFFFFF</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="on_background">#FF000000</color>
+    <color name="on_surface">#FF000000</color>
+
+    <!-- Error color -->
+    <color name="error_red">#FFB00020</color>
+
 </resources>

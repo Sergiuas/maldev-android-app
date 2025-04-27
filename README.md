@@ -11,6 +11,7 @@ The app was developed throughout the course of a university project and is not i
 - [Technologies Used](#technologies-used)
 - [Installation](#installation)
 - [Usage](#usage)
+- [Future Improvements](#future-improvements)
 - [License](#license)
 
 ## Overview
@@ -29,7 +30,7 @@ Maldev is an educational Android application that aims to teach users about malw
 
 - Programming Language: Java
 - Development Environment: Android Studio
-- Database: SQLite
+- Persistence: Room
 
 ## Installation
 
@@ -48,6 +49,10 @@ git clone https://github.com/Sergiuas/maldev-android-app.git
 2. Navigate through the modules to learn about different topics in malware development.
 3. Explore code examples and explanations to enhance your understanding.
 4. Track your progress as you complete each module.
+
+## Future Improvements
+
+- Bind the user-test and user-modules to the remote rest API ()
 
 ## License
 
