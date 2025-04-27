@@ -18,6 +18,8 @@ The app was developed throughout the course of a university project and is not i
 
 Maldev is an educational Android application that aims to teach users about malware development in a safe and controlled environment. The app provides a variety of modules, each focusing on different aspects of malware development, including code examples, explanations and videos.
 
+![Maldev App](./screen_rec.gif)
+
 ## Features
 
 - Interactive modules covering various topics in malware development
@@ -40,8 +42,9 @@ Maldev is an educational Android application that aims to teach users about malw
 git clone https://github.com/Sergiuas/maldev-android-app.git
 ```
 
-2. Open the project in Android Studio.
-3. Build and run the app on an Android emulator or physical device.
+2. Open AndroidJsonProvider dir and run the python script for the REST API.
+3. Open the project in Android Studio.
+4. Build and run the app on an Android emulator or physical device.
 
 ## Usage
 
